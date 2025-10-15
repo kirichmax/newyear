@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/newyear/static/css/main.c0893047.css",
+    "main.js": "/newyear/static/js/main.5661f41f.js",
+    "index.html": "/newyear/index.html",
+    "main.c0893047.css.map": "/newyear/static/css/main.c0893047.css.map",
+    "main.5661f41f.js.map": "/newyear/static/js/main.5661f41f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c0893047.css",
+    "static/js/main.5661f41f.js"
+  ]
+}
