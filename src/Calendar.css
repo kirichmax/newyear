@@ -1,0 +1,109 @@
+.calendar-container {
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+  margin: 20px;
+}
+
+.calendar-grid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.calendar-row {
+  display: flex;
+}
+
+.calendar-cell {
+  width: 60px;
+  height: 60px;
+  border: 1px solid #ccc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  margin: 5px;
+  background-color: #f0f0f0;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.calendar-cell.not-clickable {
+  background-color: #e0e0e0; /* Серый цвет для неактивных ячеек */
+  cursor: default;
+}
+
+.calendar-cell.clickable:hover {
+  background-color: #e0e0e0;
+}
+
+.calendar-cell.opened {
+  background-color: #d4edda; /* Зеленый цвет для открытых ячеек */
+  color: #155724;
+}
+
+.calendar-cell.opened.not-clickable { /* Если открыта, но время еще не пришло (маловероятно с новой логикой, но на всякий случай) */
+  background-color: #cce5ff; /* Светло-синий */
+  color: #004085;
+}
+
+.secret-message-button {
+  margin-top: 30px;
+  padding: 15px 30px;
+  font-size: 18px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.secret-message-button:hover {
+  background-color: #0056b3;
+}
+
+.secret-page {
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+  margin-top: 50px;
+  padding: 30px;
+  border: 2px dashed #ffc107;
+  border-radius: 10px;
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.secret-page h1 {
+  color: #007bff;
+}
+
+.secret-page button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+body{
+  background-color: rgb(250, 111, 134);
+}
+.open-all-button{
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+h2{
+  color:#4A004A;
+}
